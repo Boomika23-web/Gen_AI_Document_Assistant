@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+document_id,DOCUMENT-0001,Synthetic document identifier; preserve as text
+section,Access,Document section
+text,Account reset requests start in account settings.,Document content
+question,How do I reset access?,Evaluation question
+expected_answer,Use account settings.,Expected answer

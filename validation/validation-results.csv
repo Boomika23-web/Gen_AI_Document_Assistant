@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,SUCCESS: Document found,SUCCESS: Document found,PASS,Recorded by validate_data.py
+T02,Empty question,ERROR: Question is empty,ERROR: Question is empty,PASS,Recorded by validate_data.py
+T03,Invalid document ID,ERROR: Document ID not found,ERROR: Document ID not found,PASS,Recorded by validate_data.py
