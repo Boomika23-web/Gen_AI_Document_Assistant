@@ -94,3 +94,54 @@ python validate_data.py
 
 ## 10. Conclusion
 The document preparation and initial validation activities have been completed. The project contains a document inventory, evaluation cases and validation results for the fictional practice dataset.
+
+
+## 11. Task 2: Build Retrieval Pipeline
+
+### Objective
+To build a retrieval pipeline that searches the prepared document dataset and retrieves relevant excerpts based on user questions.
+
+### Tools and Libraries
+- Python 3
+- Pandas
+- Scikit-learn
+- TF-IDF Vectorization
+- Cosine Similarity
+- VS Code
+
+### Implementation
+1. Loaded the prepared CSV dataset.
+2. Checked the required dataset columns.
+3. Converted document records into searchable chunks.
+4. Generated TF-IDF vectors for the document chunks.
+5. Used cosine similarity to compare user questions with indexed documents.
+6. Retrieved the most relevant document excerpts.
+
+### Retrieval Results
+The pipeline was tested with questions related to:
+- Access
+- Billing
+- Privacy
+
+It successfully retrieved relevant excerpts for these categories.
+
+### Task 2 Validation Results
+
+| Test ID | Test Case | Expected Result | Observed Result | Status |
+|---|---|---|---|---|
+| T01 | Normal input | Access | Access | PASS |
+| T02 | Empty input | Validation error | Validation error | PASS |
+| T03 | Invalid top_k value | Validation error | Validation error | PASS |
+
+Total tests: 3  
+Passed: 3  
+Failed: 0
+
+### Retrieval Method
+TF-IDF converts text into numerical representations. Cosine similarity measures the similarity between the user's question and indexed document chunks to rank relevant results.
+
+### Privacy Consideration
+The pipeline retrieves relevant excerpts from the fictional practice dataset. It does not independently implement user authentication or access-control enforcement.
+
+### Task 2 Conclusion
+The retrieval pipeline was successfully implemented and tested. It can load document records, create searchable chunks, index them using TF-IDF and retrieve relevant excerpts using cosine similarity. All three validation tests passed.
