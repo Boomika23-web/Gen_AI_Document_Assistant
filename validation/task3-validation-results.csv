@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Supporting Access evidence retrieved,Supporting Access evidence retrieved,PASS,"{'document_id': 'DOCUMENT-0022', 'section': 'Access', 'text': 'Account reset requests start in account settings.', 'similarity_score': 0.6169}"
+T02,Empty question,Validation error,Validation error,PASS,Please enter a valid question.
+T03,Restricted information,ABSTAIN,ABSTAIN,PASS,Privacy restriction checked
+T04,Unsupported question,ABSTAIN,ABSTAIN,PASS,Similarity below 0.30 threshold
+T05,Invalid document ID,Document ID not found,Document ID not found,PASS,Checked against original document IDs
